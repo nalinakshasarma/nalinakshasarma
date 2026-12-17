@@ -24,6 +24,16 @@ I'm building my skills in data analytics and working on projects to turn raw dat
 ---
 
 ## 📂 Projects
+### 🍔 Swiggy Food Delivery – Exploratory Data Analysis (Python)
+
+- **Tools:** Python, Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook
+- **Dataset:** 15,000 food delivery records across 10 Indian cities.
+- **Analysis:** Customer behaviour, food preferences, restaurant performance, delivery efficiency and ordering trends.
+- **Key Insights:** Identified popular food categories, peak ordering hours, customer retention patterns and delivery performance across cities.
+- **Business Recommendations:** Suggested strategies to improve delivery efficiency, customer satisfaction and business growth.
+
+[🔗 View Project](https://github.com/nalinakshasarma/swiggy-food-delivery-data-analysis)
+
 ### ✈️ Flight Price EDA - Python
 
 Exploratory Data Analysis of flight prices using Python, Pandas, NumPy, Matplotlib and Seaborn.
